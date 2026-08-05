@@ -52,7 +52,7 @@ export default function Footer() {
             <GithubIcon />
           </a>
           <a
-            href="https://linkedin.com/in/kavit-mandalaywala"
+            href="https://www.linkedin.com/in/kaveet-mandalaywala/"
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors"
