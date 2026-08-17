@@ -240,7 +240,7 @@ export default function Hero() {
                 </svg>
               </a>
               <a
-                href="https://linkedin.com/in/kavit-mandalaywala"
+                href="https://www.linkedin.com/in/kaveet-mandalaywala/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"

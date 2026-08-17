@@ -25,7 +25,7 @@ export default function Navbar() {
         <a href="#projects" className="text-white/80 hover:text-white text-sm font-sans transition-colors">Projects</a>
         <a href="#skills" className="text-white/80 hover:text-white text-sm font-sans transition-colors">Skills</a>
         <a href="mailto:kjm7361@psu.edu" className="text-white/80 hover:text-white text-sm font-sans transition-colors">Contact</a>
-        <a href="https://linkedin.com/in/kavit-mandalaywala" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white text-sm font-sans transition-colors">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/kaveet-mandalaywala/" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white text-sm font-sans transition-colors">LinkedIn</a>
       </div>
 
       {/* Buttons */}
@@ -37,12 +37,6 @@ export default function Navbar() {
           className="hidden md:inline-flex items-center bg-blue-600 hover:bg-blue-500 text-white text-sm font-sans px-4 py-1.5 rounded-full transition-colors"
         >
           Download My Resume
-        </a>
-        <a
-          href="mailto:kjm7361@psu.edu"
-          className="inline-flex items-center bg-blue-500 hover:bg-blue-400 text-white text-sm font-sans px-4 py-1.5 rounded-full transition-colors"
-        >
-          Contact
         </a>
       </div>
     </nav>
