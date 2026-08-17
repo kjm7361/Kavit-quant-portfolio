@@ -38,12 +38,6 @@ export default function Navbar() {
         >
           Download My Resume
         </a>
-        <a
-          href="mailto:kjm7361@psu.edu"
-          className="inline-flex items-center bg-blue-500 hover:bg-blue-400 text-white text-sm font-sans px-4 py-1.5 rounded-full transition-colors"
-        >
-          Contact
-        </a>
       </div>
     </nav>
   )

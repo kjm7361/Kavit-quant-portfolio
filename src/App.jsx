@@ -7,7 +7,6 @@ import Bio from './components/Bio'
 import Coursework from './components/Coursework'
 import MonteCarloLab from './components/MonteCarloLab'
 import SceneAurora from './components/SceneAurora'
-import Skills from './components/Skills'
 import Experience from './components/Experience'
 import SceneOcean from './components/SceneOcean'
 import QuoteJobs from './components/QuoteJobs'
@@ -52,7 +51,6 @@ export default function App() {
       <Coursework />
       <MonteCarloLab />
       <SceneAurora />
-      <Skills />
       <Experience />
       <SceneOcean />
       <QuoteJobs />
